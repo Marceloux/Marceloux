@@ -6,33 +6,28 @@
 </h3>
 
 <p align="center">
-  Building intelligent systems and digital experiences.
+  Building intelligent systems, scalable applications and digital experiences.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/marceloborges-dev">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin" />
-  </a>
-  <img src="https://img.shields.io/badge/Brazil-SP-009739?style=for-the-badge" />
+  Santo André, São Paulo — Brazil
 </p>
 
 ---
 
 ## About Me
 
-I'm a Full Stack Developer with a degree in Systems
-Analysis and Development from FIAP.
+I'm a Full Stack Developer with a degree in Systems Analysis and Development from FIAP, passionate about technology, innovation and artificial intelligence.
 
-My focus is building scalable applications, intelligent
-agents, modern web experiences and business automation
-solutions.
+I focus on developing scalable applications, intelligent agents, modern interfaces and business automation solutions.
 
 - Full Stack Development
 - Artificial Intelligence & LLM Integrations
-- Business Process Automation
+- AI Agents & Business Automation
 - REST APIs & Webhooks
-- UI/UX & Interactive Web Experiences
+- UI/UX & Interactive Experiences
 - Agile Development & CI/CD
+- Software Architecture & System Integrations
 
 ---
 
@@ -40,65 +35,96 @@ solutions.
 
 ### Frontend
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,sass" />
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,angular,tailwind,sass" alt="Frontend technologies" />
+</p>
 
 ### Backend
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,python,php" />
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,python,php" alt="Backend technologies" />
+</p>
 
 ### Databases
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite" />
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite" alt="Databases" />
+</p>
 
 ### Tools & DevOps
 
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,linux,vscode,vercel,jest" />
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,linux,vscode,vercel,jest" alt="Development tools" />
+</p>
+
+### Creative Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=threejs,figma" alt="Creative development tools" />
+</p>
 
 ### Artificial Intelligence & Automation
 
-![LLMs](https://img.shields.io/badge/LLMs-111827?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI_Agents-7C3AED?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-18181B?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI%20Agents-7C3AED?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-2563EB?style=for-the-badge)
-![REST API](https://img.shields.io/badge/REST_API-059669?style=for-the-badge)
+![Automation](https://img.shields.io/badge/Automation-059669?style=for-the-badge)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-0284C7?style=for-the-badge)
 ![Webhooks](https://img.shields.io/badge/Webhooks-EA580C?style=for-the-badge)
 
 ---
 
-## Current Project
+## Featured Project
 
 ### Bibi — by MFB Tech
 
-AI-powered agent platform designed for business
-automation, intelligent conversations, sales and
-system integrations.
+> Intelligence beyond conversation.
 
-**Current development focus:**
+Bibi is an AI-powered agent platform designed to connect people, business processes and intelligent systems.
 
-- Intelligent conversational agents
+The project goes beyond traditional chatbots, focusing on contextual intelligence, automation and business integrations.
+
+### Development Focus
+
 - Multi-provider LLM architecture
-- Knowledge retrieval and RAG
-- Business automation
+- Intelligent conversational agents
+- Context management and conversation memory
+- Retrieval-Augmented Generation (RAG)
+- Business process automation
+- Sales and customer experience
 - API and webhook integrations
-- Context and conversation memory
 - CRM and ERP integration capabilities
+- Multi-channel architecture
 
-Status: In development
-
----
-
-## GitHub Statistics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Marceloux&show_icons=true&theme=github_dark&hide_border=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Marceloux&layout=compact&theme=github_dark&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Marceloux&theme=github-dark-blue&hide_border=true" />
-</p>
+![Status](https://img.shields.io/badge/Status-In%20Development-22C55E?style=for-the-badge)
 
 ---
 
+## Professional Interests
+
+- Artificial Intelligence
+- Software Engineering
+- SaaS Development
+- Business Automation
+- Intelligent Agents
+- System Integrations
+- Interactive 3D Websites
+- Digital Product Development
+
+---
+
+## GitHub Activity
+
 <p align="center">
-  <i>Turning complex problems into intelligent solutions.</i>
+  <img src="https://streak-stats.demolab.com/?user=Marceloux&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+---
+
+<p align="center">
+  <strong>Turning complex problems into intelligent solutions.</strong>
+</p>
+
+<p align="center">
+  Marcelo Borges | MFB Tech
 </p>
