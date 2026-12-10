@@ -45,6 +45,8 @@ Three personal systems, each exploring a different area of software engineering.
 
 ### [LicenciaAI](https://www.licenciaai.com.br)
 
+[![LicenciaAI — current website homepage](assets/licenciaai-preview.jpg)](https://www.licenciaai.com.br)
+
 Web development project showcased with the owner's permission. [Visit website](https://www.licenciaai.com.br).
 
 ### Personal & educational websites
