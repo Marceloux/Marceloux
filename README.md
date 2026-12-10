@@ -41,22 +41,12 @@ Three personal systems, each exploring a different area of software engineering.
 </tr>
 </table>
 
-## Web experiences
-
-Selected website concepts and responsive interfaces, focused on visual identity, usability and motion.
+## Personal web projects
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="assets/arena-preview.jpg"><img src="assets/arena-preview.jpg" alt="Arena Imperium gym website prototype" width="420"></a><h3>Arena Imperium</h3><p>Gym website prototype exploring scroll-driven motion and editorial design.</p><a href="assets/arena-preview.jpg">View preview</a></td>
 <td width="50%" valign="top"><a href="https://github.com/Marceloux/web_project_homeland"><img src="assets/homeland-preview.jpg" alt="De Pátria para Pátria responsive gallery" width="420"></a><h3>De Pátria para Pátria</h3><p>Responsive gallery built during TripleTen's web development course.</p><a href="https://github.com/Marceloux/web_project_homeland">Source code</a></td>
-</tr>
-<tr>
-<td valign="top"><h3>Montare</h3><p>Website with a focus on brand presentation.</p><a href="https://montare-site.vercel.app"><strong>Visit website</strong></a> · <a href="https://github.com/Marceloux/montare-site">Source</a></td>
-<td valign="top"><h3>Casa Leon Buffet</h3><p>Portfolio and contact-oriented website prototype.</p><a href="https://casa-leon-buffet.vercel.app"><strong>Visit prototype</strong></a></td>
-</tr>
-<tr>
-<td valign="top"><h3>Andressa Yôga</h3><p>Wellness website prototype.</p><a href="https://andressa-yoga.vercel.app"><strong>Visit prototype</strong></a></td>
-<td valign="top"><h3>Personal portfolio</h3><p>My developer website and project collection.</p><a href="https://www.marceloborgesdev.com.br"><strong>Visit website</strong></a> · <a href="https://github.com/Marceloux/marceloborgesdev-PAGE">Source</a></td>
+<td width="50%" valign="top"><h3>Personal portfolio</h3><p>My developer website and project collection.</p><a href="https://www.marceloborgesdev.com.br"><strong>Visit website</strong></a> · <a href="https://github.com/Marceloux/marceloborgesdev-PAGE">Source</a></td>
 </tr>
 </table>
 
