@@ -43,20 +43,14 @@ Three personal systems, each exploring a different area of software engineering.
 
 ## Web projects
 
-### [LicenciaAI](https://www.licenciaai.com.br)
-
-[![LicenciaAI — current website homepage](assets/licenciaai-preview.jpg)](https://www.licenciaai.com.br)
-
-Web development project showcased with the owner's permission. [Visit website](https://www.licenciaai.com.br).
-
-### Personal & educational websites
-
 <table>
 <tr>
+<td width="50%" valign="top"><a href="https://www.licenciaai.com.br"><img src="assets/licenciaai-preview.jpg" alt="LicenciaAI website homepage" width="420"></a><h3>LicenciaAI</h3><p>Web development project showcased with the owner's permission.</p><a href="https://www.licenciaai.com.br">Visit website</a></td>
 <td width="50%" valign="top"><a href="https://github.com/Marceloux/web_project_homeland"><img src="assets/homeland-preview.jpg" alt="De Pátria para Pátria responsive gallery" width="420"></a><h3>De Pátria para Pátria</h3><p>Responsive gallery built during TripleTen's web development course.</p><a href="https://github.com/Marceloux/web_project_homeland">Source code</a></td>
-<td width="50%" valign="top"><h3>Personal portfolio</h3><p>My developer website and project collection.</p><a href="https://www.marceloborgesdev.com.br"><strong>Visit website</strong></a> · <a href="https://github.com/Marceloux/marceloborgesdev-PAGE">Source</a></td>
 </tr>
 </table>
+
+**[Personal portfolio](https://www.marceloborgesdev.com.br)** · [Source code](https://github.com/Marceloux/marceloborgesdev-PAGE)
 
 ## Skills
 
